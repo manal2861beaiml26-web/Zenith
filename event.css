@@ -1,0 +1,405 @@
+/* =========================
+   EVENTIFY STYLE CSS
+========================= */
+
+:root {
+    --bs-primary: #6546D7;
+    --bs-primary-rgb: 101, 70, 215;
+
+    --bs-secondary: #FF8A45;
+    --bs-secondary-rgb: 255, 138, 69;
+
+    --bs-light: #F6F4FC;
+    --bs-dark: #211D35;
+
+    --purple: #6546D7;
+    --orange: #FF8A45;
+    --light-purple: #F6F4FC;
+    --dark-navy: #211D35;
+}
+
+
+/* GENERAL */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #211D35;
+}
+
+section {
+    scroll-margin-top: 80px;
+}
+
+
+/* NAVBAR */
+
+.navbar-brand {
+    color: var(--purple) !important;
+}
+
+.navbar-brand i {
+    color: var(--orange);
+}
+
+.nav-link {
+    font-weight: 500;
+    margin: 0 7px;
+    transition: 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--purple) !important;
+}
+
+
+/* BUTTONS */
+
+.btn-primary {
+    background-color: var(--purple);
+    border-color: var(--purple);
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #5135b5;
+    border-color: #5135b5;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(101, 70, 215, 0.25);
+}
+
+.btn-secondary {
+    background-color: var(--orange);
+    border-color: var(--orange);
+    color: white;
+    transition: 0.3s;
+}
+
+.btn-secondary:hover {
+    background-color: #e76f2e;
+    border-color: #e76f2e;
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(255, 138, 69, 0.25);
+}
+
+.btn-outline-primary {
+    color: var(--purple);
+    border-color: var(--purple);
+    transition: 0.3s;
+}
+
+.btn-outline-primary:hover {
+    background-color: var(--purple);
+    border-color: var(--purple);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(101, 70, 215, 0.2);
+}
+
+
+/* HERO */
+
+.hero-section {
+    background: linear-gradient(
+        135deg,
+        #F6F4FC,
+        #FFFFFF
+    );
+}
+
+.hero-section h1 {
+    color: var(--dark-navy);
+}
+
+.hero-section h1 span {
+    color: var(--purple);
+}
+
+.hero-img {
+    width: 100%;
+    height: 430px;
+    object-fit: cover;
+}
+
+
+/* CATEGORY CARDS */
+
+.category-card {
+    background: white;
+    padding: 25px 12px;
+    border-radius: 15px;
+    height: 100%;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    transition: 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(101, 70, 215, 0.15);
+}
+
+.category-icon {
+    font-size: 38px;
+    color: var(--purple);
+    margin-bottom: 12px;
+}
+
+.category-card h5 {
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.category-card p {
+    font-size: 13px;
+    color: #777;
+    margin-bottom: 0;
+}
+
+
+/* EVENT CARDS */
+
+.event-card {
+    border: none;
+    overflow: hidden;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.event-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+.event-card .card-img-top {
+    height: 210px;
+    object-fit: cover;
+}
+
+.event-card .card-body {
+    padding: 20px;
+}
+
+.event-card .badge {
+    border-radius: 20px;
+    padding: 7px 12px;
+}
+
+.date-box {
+    background-color: var(--light-purple);
+    color: var(--purple);
+    width: 55px;
+    height: 60px;
+    border-radius: 10px;
+    text-align: center;
+    padding-top: 5px;
+    margin: 10px 0;
+}
+
+.date-box strong {
+    display: block;
+    font-size: 20px;
+}
+
+.date-box small {
+    font-size: 11px;
+    font-weight: bold;
+}
+
+
+/* EVENT OF THE MONTH */
+
+.event-month {
+    background-color: var(--light-purple);
+}
+
+
+/* WHY CHOOSE EVENTIFY */
+
+.feature-card {
+    padding: 30px 20px;
+    border-radius: 15px;
+    background: white;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+    height: 100%;
+    transition: 0.3s;
+}
+
+.feature-card:hover {
+    transform: translateY(-7px);
+}
+
+.feature-card i {
+    font-size: 42px;
+    color: var(--purple);
+    margin-bottom: 15px;
+}
+
+.feature-card h5 {
+    font-weight: 700;
+}
+
+.feature-card p {
+    color: #777;
+}
+
+
+/* ORGANIZER */
+
+.organizer-section {
+    background-color: var(--purple);
+}
+
+.organizer-box {
+    color: white;
+    padding: 50px 20px;
+}
+
+.organizer-box p {
+    max-width: 600px;
+    margin: 15px auto 20px;
+    font-size: 17px;
+}
+
+
+/* NEWSLETTER */
+
+.newsletter {
+    background-color: #f8f8fb;
+}
+
+.newsletter-form {
+    max-width: 600px;
+}
+
+.newsletter-form .form-control {
+    height: 50px;
+}
+
+
+/* FOOTER */
+
+.footer {
+    background-color: var(--dark-navy);
+}
+
+.footer h3 {
+    color: white;
+}
+
+.footer h3 i {
+    color: var(--orange);
+}
+
+.footer h5 {
+    margin-bottom: 20px;
+}
+
+.footer p,
+.footer li {
+    color: #c8c5d2;
+    margin-bottom: 10px;
+}
+
+.footer a {
+    text-decoration: none;
+    color: #c8c5d2;
+    transition: 0.3s;
+}
+
+.footer a:hover {
+    color: var(--orange);
+}
+
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.social-icons a {
+    font-size: 20px;
+}
+
+
+/* TABLET */
+
+@media (max-width: 991px) {
+
+    .navbar-nav {
+        margin-top: 15px;
+    }
+
+    .navbar .d-flex {
+        margin-top: 15px;
+        margin-bottom: 10px;
+    }
+
+    .hero-img {
+        height: 350px;
+    }
+}
+
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+
+    .hero-section {
+        text-align: center;
+    }
+
+    .hero-section h1 {
+        font-size: 40px;
+    }
+
+    .hero-section .d-flex {
+        justify-content: center;
+    }
+
+    .hero-img {
+        height: 280px;
+    }
+
+    .category-card {
+        padding: 20px 8px;
+    }
+
+    .category-icon {
+        font-size: 30px;
+    }
+
+    .event-card .card-img-top {
+        height: 220px;
+    }
+}
+
+
+/* SMALL MOBILE */
+
+@media (max-width: 575px) {
+
+    .hero-section h1 {
+        font-size: 34px;
+    }
+
+    .hero-section p {
+        font-size: 16px;
+    }
+
+    .hero-section .btn {
+        width: 100%;
+    }
+
+    .newsletter-form {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .newsletter-form .btn {
+        width: 100%;
+    }
+}
