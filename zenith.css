@@ -1,0 +1,1066 @@
+/* =========================================
+   ZENITH - DISCOVER BEYOND THE SKY
+   CSS ONLY
+========================================= */
+
+
+/* =========================================
+   1. BASIC RESET
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #080B20;
+    color: #EEF0FA;
+    line-height: 1.6;
+}
+
+
+/* =========================================
+   2. GENERAL STYLING
+========================================= */
+
+.container {
+    width: 90%;
+    max-width: 1150px;
+    margin: auto;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 60px;
+}
+
+h2 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+h3 {
+    font-size: 23px;
+}
+
+
+/* =========================================
+   3. HEADER
+========================================= */
+
+header {
+    background-color: #080B20;
+    border-bottom: 1px solid rgba(66, 188, 235, 0.2);
+
+    position: sticky;
+    top: 0;
+
+    z-index: 1000;
+}
+
+.navbar {
+    min-height: 75px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    gap: 30px;
+}
+
+
+/* Logo */
+
+.logo {
+    font-size: 28px;
+    font-weight: bold;
+
+    letter-spacing: 5px;
+
+    color: #EEF0FA;
+}
+
+.logo::first-letter {
+    color: #42BCEB;
+}
+
+
+/* Navigation */
+
+nav ul {
+    display: flex;
+
+    align-items: center;
+
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #B9BCD3;
+
+    font-size: 15px;
+
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #42BCEB;
+}
+
+
+/* =========================================
+   4. HERO SECTION
+========================================= */
+
+.hero {
+    min-height: 85vh;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    position: relative;
+
+    overflow: hidden;
+
+    background:
+        radial-gradient(
+            circle at 20% 20%,
+            rgba(101, 69, 197, 0.4),
+            transparent 30%
+        ),
+
+        radial-gradient(
+            circle at 80% 30%,
+            rgba(66, 188, 235, 0.25),
+            transparent 30%
+        ),
+
+        linear-gradient(
+            180deg,
+            #11153D,
+            #080B20
+        );
+}
+
+
+/* Stars */
+
+.hero::before {
+    content: "";
+
+    position: absolute;
+
+    width: 3px;
+    height: 3px;
+
+    background: white;
+
+    top: 15%;
+    left: 15%;
+
+    border-radius: 50%;
+
+    box-shadow:
+        100px 80px white,
+        220px 30px white,
+        350px 130px white,
+        500px 50px white,
+        650px 150px white,
+        800px 40px white,
+        950px 120px white;
+}
+
+
+/* Hero Content */
+
+.hero-content {
+    width: 90%;
+    max-width: 850px;
+
+    position: relative;
+
+    z-index: 2;
+}
+
+.eyebrow {
+    color: #42BCEB;
+
+    font-size: 13px;
+
+    font-weight: bold;
+
+    letter-spacing: 4px;
+
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 70px;
+
+    margin-bottom: 25px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #EEF0FA,
+            #42BCEB,
+            #6545C5
+        );
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+
+.hero p {
+    color: #B9BCD3;
+
+    font-size: 18px;
+
+    max-width: 700px;
+
+    margin: 0 auto 30px;
+}
+
+
+/* =========================================
+   5. BUTTON
+========================================= */
+
+.btn {
+    display: inline-block;
+
+    padding: 13px 28px;
+
+    border-radius: 30px;
+
+    background:
+        linear-gradient(
+            135deg,
+            #6545C5,
+            #42BCEB
+        );
+
+    color: white;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-3px);
+
+    box-shadow:
+        0 10px 30px
+        rgba(66, 188, 235, 0.25);
+}
+
+
+/* =========================================
+   6. COMMON SECTIONS
+========================================= */
+
+section {
+    padding: 80px 0;
+}
+
+.welcome,
+.featured,
+.fact-section,
+.explore,
+.missions,
+.discoveries,
+.contact {
+    background-color: #080B20;
+}
+
+.welcome {
+    text-align: center;
+}
+
+.welcome p {
+    color: #B9BCD3;
+
+    max-width: 800px;
+
+    margin: 10px auto;
+
+    font-size: 17px;
+}
+
+
+/* =========================================
+   7. SECTION HEADINGS
+========================================= */
+
+.featured h2,
+.explore > .container > h2,
+.missions > .container > h2,
+.discoveries > .container > h2,
+.contact > .container > h2 {
+    margin-top: 60px;
+}
+
+.section-title {
+    text-align: center;
+
+    margin-bottom: 45px;
+}
+
+.section-title h2 {
+    margin-bottom: 10px;
+}
+
+.section-title p {
+    color: #B9BCD3;
+}
+
+
+/* =========================================
+   8. CARDS
+========================================= */
+
+.cards {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 25px;
+
+    margin-top: 30px;
+}
+
+.card {
+    background-color: #17143D;
+
+    border-radius: 18px;
+
+    overflow: hidden;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.07);
+
+    box-shadow:
+        0 10px 30px
+        rgba(0, 0, 0, 0.25);
+
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+
+    border-color:
+        rgba(66, 188, 235, 0.5);
+
+    box-shadow:
+        0 15px 40px
+        rgba(0, 0, 0, 0.4);
+}
+
+.card img {
+    height: 210px;
+
+    object-fit: cover;
+
+    transition: 0.4s;
+}
+
+.card:hover img {
+    transform: scale(1.05);
+}
+
+.card-content {
+    padding: 25px;
+}
+
+.card-content h3 {
+    margin-bottom: 12px;
+}
+
+.card-content p {
+    color: #B9BCD3;
+
+    font-size: 15px;
+
+    margin-bottom: 15px;
+}
+
+.card-content a {
+    color: #42BCEB;
+
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.card-content a:hover {
+    color: #EEF0FA;
+}
+
+
+/* =========================================
+   9. SPACE FACT
+========================================= */
+
+.fact-section {
+    padding-top: 20px;
+}
+
+.fact {
+    background-color: #17143D;
+
+    border-left: 5px solid #42BCEB;
+
+    padding: 30px;
+
+    border-radius: 12px;
+}
+
+.fact h3 {
+    color: #42BCEB;
+
+    margin-bottom: 10px;
+}
+
+.fact p {
+    color: #B9BCD3;
+}
+
+
+/* =========================================
+   10. EXPLORE SECTION
+========================================= */
+
+.explore {
+    background:
+        radial-gradient(
+            circle at 50% 0%,
+            rgba(101, 69, 197, 0.2),
+            transparent 40%
+        );
+
+    text-align: center;
+}
+
+.explore > .container > p {
+    color: #B9BCD3;
+
+    max-width: 750px;
+
+    margin: 0 auto 30px;
+}
+
+
+/* =========================================
+   11. PLANET GRID
+========================================= */
+
+.planet-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-top: 30px;
+
+    text-align: left;
+}
+
+.planet-card {
+    background-color: #17143D;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.08);
+
+    transition: 0.3s;
+}
+
+.planet-card:hover {
+    transform: translateY(-7px);
+
+    border-color: #42BCEB;
+}
+
+.planet-card img {
+    height: 180px;
+
+    object-fit: cover;
+}
+
+.planet-content {
+    padding: 20px;
+}
+
+.planet-content span {
+    display: inline-block;
+
+    color: #42BCEB;
+
+    font-size: 12px;
+
+    border: 1px solid #42BCEB;
+
+    padding: 3px 9px;
+
+    border-radius: 20px;
+
+    margin-bottom: 10px;
+}
+
+.planet-content h3 {
+    margin-bottom: 8px;
+}
+
+.planet-content p {
+    color: #B9BCD3;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   12. GALLERY
+========================================= */
+
+.gallery {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+
+    gap: 20px;
+
+    margin-top: 30px;
+}
+
+.gallery figure {
+    background-color: #17143D;
+
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.08);
+
+    transition: 0.3s;
+}
+
+.gallery figure:hover {
+    transform: translateY(-5px);
+
+    border-color: #42BCEB;
+}
+
+.gallery img {
+    height: 220px;
+
+    object-fit: cover;
+}
+
+.gallery figcaption {
+    padding: 15px;
+
+    color: #B9BCD3;
+
+    text-align: left;
+}
+
+
+/* =========================================
+   13. BLACK HOLE
+========================================= */
+
+.black-hole {
+    background-color: #17143D;
+
+    padding: 35px;
+
+    margin-top: 50px;
+
+    border-radius: 18px;
+
+    border: 1px solid
+        rgba(101, 69, 197, 0.5);
+
+    text-align: left;
+}
+
+.black-hole h2 {
+    color: #42BCEB;
+}
+
+.black-hole p {
+    color: #B9BCD3;
+}
+
+
+/* =========================================
+   14. MISSIONS
+========================================= */
+
+.missions {
+    background:
+        linear-gradient(
+            180deg,
+            #080B20,
+            #0D1030
+        );
+}
+
+.missions > .container > p {
+    color: #B9BCD3;
+}
+
+
+/* =========================================
+   15. TIMELINE
+========================================= */
+
+.timeline {
+    max-width: 800px;
+
+    margin: 40px auto;
+
+    border-left: 3px solid #6545C5;
+
+    padding-left: 30px;
+}
+
+.timeline-item {
+    background-color: #17143D;
+
+    padding: 25px;
+
+    margin-bottom: 25px;
+
+    border-radius: 14px;
+
+    position: relative;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.07);
+}
+
+.timeline-item::before {
+    content: "";
+
+    position: absolute;
+
+    width: 15px;
+    height: 15px;
+
+    background-color: #42BCEB;
+
+    border-radius: 50%;
+
+    left: -39px;
+
+    top: 28px;
+
+    box-shadow:
+        0 0 0 5px #080B20;
+}
+
+.timeline-item span {
+    color: #42BCEB;
+
+    font-weight: bold;
+}
+
+.timeline-item h3 {
+    margin: 8px 0;
+}
+
+.timeline-item p {
+    color: #B9BCD3;
+}
+
+
+/* =========================================
+   16. DISCOVERIES
+========================================= */
+
+.discoveries {
+    background-color: #080B20;
+}
+
+.discoveries > .container > p {
+    color: #B9BCD3;
+}
+
+
+/* Discovery Feature */
+
+.discovery-feature {
+    display: grid;
+
+    grid-template-columns:
+        1fr 1fr;
+
+    gap: 40px;
+
+    align-items: center;
+
+    background-color: #17143D;
+
+    padding: 25px;
+
+    border-radius: 18px;
+
+    margin-top: 40px;
+
+    margin-bottom: 50px;
+}
+
+.discovery-feature img {
+    height: 350px;
+
+    object-fit: cover;
+
+    border-radius: 14px;
+}
+
+.discovery-feature h2 {
+    color: #42BCEB;
+}
+
+.discovery-feature p {
+    color: #B9BCD3;
+
+    margin-bottom: 15px;
+}
+
+
+/* =========================================
+   17. CONTACT
+========================================= */
+
+.contact {
+    background:
+        radial-gradient(
+            circle at 50% 0,
+            rgba(101, 69, 197, 0.2),
+            transparent 40%
+        );
+}
+
+.contact > .container > p {
+    color: #B9BCD3;
+}
+
+.contact form {
+    max-width: 750px;
+
+    margin: 40px auto 0;
+
+    background-color: #17143D;
+
+    padding: 35px;
+
+    border-radius: 18px;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.08);
+}
+
+
+/* Form Group */
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+
+    margin-bottom: 8px;
+
+    font-weight: bold;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 100%;
+
+    padding: 14px;
+
+    background-color: #0D1030;
+
+    color: #EEF0FA;
+
+    border: 1px solid
+        rgba(255, 255, 255, 0.15);
+
+    border-radius: 10px;
+
+    outline: none;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 15px;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+    border-color: #42BCEB;
+
+    box-shadow:
+        0 0 10px
+        rgba(66, 188, 235, 0.15);
+}
+
+
+/* =========================================
+   18. FOOTER
+========================================= */
+
+footer {
+    background-color: #060818;
+
+    border-top: 1px solid
+        rgba(255, 255, 255, 0.08);
+
+    padding: 50px 0 25px;
+}
+
+.footer-content {
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 40px;
+}
+
+.footer-content h3 {
+    margin-bottom: 10px;
+}
+
+.footer-content p {
+    color: #B9BCD3;
+}
+
+.footer-content ul li {
+    margin-bottom: 7px;
+}
+
+.footer-content ul li a {
+    color: #B9BCD3;
+
+    transition: 0.3s;
+}
+
+.footer-content ul li a:hover {
+    color: #42BCEB;
+}
+
+footer hr {
+    margin: 30px 0;
+
+    border: none;
+
+    border-top: 1px solid
+        rgba(255, 255, 255, 0.08);
+}
+
+.copyright {
+    text-align: center;
+
+    color: #777B98;
+
+    font-size: 13px;
+}
+
+
+/* =========================================
+   19. HOVER EFFECTS
+========================================= */
+
+a {
+    transition: 0.3s;
+}
+
+img {
+    transition: 0.4s;
+}
+
+
+/* =========================================
+   20. RESPONSIVE DESIGN
+========================================= */
+
+
+/* Tablets */
+
+@media screen and (max-width: 950px) {
+
+    .navbar {
+        flex-direction: column;
+
+        padding: 20px 0;
+    }
+
+    nav ul {
+        flex-wrap: wrap;
+
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 55px;
+    }
+
+    .cards {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .planet-grid {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+    .discovery-feature {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* Mobile */
+
+@media screen and (max-width: 600px) {
+
+    .container {
+        width: 92%;
+    }
+
+    .navbar {
+        gap: 15px;
+    }
+
+    .logo {
+        font-size: 24px;
+    }
+
+    nav ul {
+        gap: 10px;
+    }
+
+    nav ul li a {
+        font-size: 13px;
+    }
+
+    .hero {
+        min-height: 75vh;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p {
+        font-size: 15px;
+    }
+
+    h1 {
+        font-size: 40px;
+    }
+
+    h2 {
+        font-size: 30px;
+    }
+
+    section {
+        padding: 60px 0;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .planet-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 200px;
+    }
+
+    .discovery-feature {
+        padding: 15px;
+    }
+
+    .discovery-feature img {
+        height: 230px;
+    }
+
+    .timeline {
+        padding-left: 20px;
+    }
+
+    .timeline-item::before {
+        left: -29px;
+    }
+
+    .contact form {
+        padding: 20px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+    }
+
+}
